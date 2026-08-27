@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Calculator -->
+        <main class="calculator">
+
+            <!-- Header -->
+            <header class="top-bar">
+                <div>
+                    <h1>Scientific Calculator</h1>
+                    <span>Advanced Math Engine</span>
+                </div>
+
+                <button id="themeBtn" class="icon-btn" title="Toggle Theme">
+                    ☀️
+                </button>
+            </header>
+
+            <!-- Display -->
+            <section class="display">
+
+                <div class="display-top">
+                    <span id="modeDisplay">DEG</span>
+
+                    <button id="copyBtn" class="copy-btn">
+                        Copy
+                    </button>
+                </div>
+
+                <div id="expression" class="expression">
+                    0
+                </div>
+
+                <div id="result" class="result">
+                    0
+                </div>
+
+            </section>
+
+            <!-- Mode Buttons -->
+            <div class="mode-row">
+
+                <button id="angleBtn" class="mode active">
+                    DEG
+                </button>
+
+                <button class="mode" data-constant="PI">
+                    π
+                </button>
+
+                <button class="mode" data-constant="E">
+                    e
+                </button>
+
+                <button id="historyBtn" class="mode">
+                    History
+                </button>
+
+            </div>
+
+            <!-- Calculator Buttons -->
+            <section class="buttons">
+
+                <!-- Row 1 -->
+                <button class="scientific" data-action="inverse">
+                    2nd
+                </button>
+
+                <button class="scientific" data-function="sin">
+                    sin
+                </button>
+
+                <button class="scientific" data-function="cos">
+                    cos
+                </button>
+
+                <button class="scientific" data-function="tan">
+                    tan
+                </button>
+
+                <button class="scientific" data-function="log">
+                    log
+                </button>
+
+            </section>
+
+            <section class="buttons">
+
+                <!-- Row 2 -->
+                <button class="scientific" data-function="asin">
+                    sin⁻¹
+                </button>
+
+                <button class="scientific" data-function="acos">
+                    cos⁻¹
+                </button>
+
+                <button class="scientific" data-function="atan">
+                    tan⁻¹
+                </button>
+
+                <button class="scientific" data-function="ln">
+                    ln
+                </button>
+
+                <button class="scientific" data-function="sqrt">
+                    √
+                </button>
+
+                <!-- Row 3 -->
+                <button class="scientific" data-action="square">
+                    x²
+                </button>
+
+                <button class="scientific" data-action="power">
+                    xʸ
+                </button>
+
+                <button class="scientific" data-action="factorial">
+                    x!
+                </button>
+
+                <button class="scientific" data-action="percent">
+                    %
+                </button>
+
+                <button class="scientific" data-action="reciprocal">
+                    1/x
+                </button>
+
+                <!-- Row 4 -->
+                <button class="danger" data-action="clear">
+                    AC
+                </button>
+
+                <button class="danger" data-action="delete">
+                    DEL
+                </button>
+
+                <button class="operator" data-value="(">
+                    (
+                </button>
+
+                <button class="operator" data-value=")">
+                    )
+                </button>
+
+                <button class="operator" data-value="/">
+                    ÷
+                </button>
+
+                <!-- Row 5 -->
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+
+                <button class="operator" data-value="*">
+                    ×
+                </button>
+
+                <button class="scientific" data-function="abs">
+                    |x|
+                </button>
+
+                <!-- Row 6 -->
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+
+                <button class="operator" data-value="-">
+                    −
+                </button>
+
+                <button class="scientific" data-function="exp">
+                    eˣ
+                </button>
+
+                <!-- Row 7 -->
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+
+                <button class="operator" data-value="+">
+                    +
+                </button>
+
+                <button class="scientific" data-action="sign">
+                    ±
+                </button>
+
+                <!-- Row 8 -->
+                <button class="zero" data-value="0">
+                    0
+                </button>
+
+                <button data-value=".">
+                    .
+                </button>
+
+                <button class="equals" data-action="calculate">
+                    =
+                </button>
+
+            </section>
+
+        </main>
+
+
+        <!-- History Panel -->
+        <aside id="historyPanel" class="history-panel">
+
+            <div class="history-header">
+                <h2>History</h2>
+
+                <button id="clearHistory">
+                    Clear
+                </button>
+            </div>
+
+            <div id="historyList" class="history-list">
+                <p class="empty-history">
+                    No calculations yet
+                </p>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
